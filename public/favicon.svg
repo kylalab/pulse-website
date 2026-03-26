@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- 네이비 배경, 둥근 모서리 -->
+  <rect width="32" height="32" rx="7" fill="#1a3a5c"/>
+  <!-- 흰색 'P' -->
+  <text x="7" y="24" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="white">P</text>
+  <!-- 골드 점 (오른쪽 상단) -->
+  <circle cx="26" cy="6" r="3.5" fill="#c9a84c"/>
+</svg>
